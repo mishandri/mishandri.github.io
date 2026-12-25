@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "BI аналитика"
-permalink: /category/продуктовая-аналитика/
+# title: "BI аналитика"
+permalink: /category/bi-аналитика/
 ---
 <ul>
 {% for post in site.categories["BI аналитика"] %}
