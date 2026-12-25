@@ -1,3 +1,9 @@
+---
+layout: default
+title: Портфолио
+permalink: /portfolioDA_ru/
+---
+
 ### [About me (EN)](/) | [Обо мне (RU)](/about_ru/) | [Статьи](/category/)
 
 ### [Portfolio DA (EN)](/portfolioDA/) | Портфолио DA (RU)
