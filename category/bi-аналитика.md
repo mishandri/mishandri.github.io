@@ -5,6 +5,6 @@ permalink: /category/bi-аналитика/
 ---
 <ul>
 {% for post in site.categories["BI аналитика"] %}
-  <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+  <li>{{ post.date | date: "%Y-%m-%d" }} - <a href="{{ post.url }}">{{ post.title }}</a></li>
 {% endfor %}
 </ul>
