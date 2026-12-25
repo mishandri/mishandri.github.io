@@ -21,3 +21,20 @@ navigation:
     url: /portfolioDA_ru/    
   - title: Портфолио Дата-сайентиста (RU)
     url: /portfolioDS_ru/  
+  - title: Статьи (категории)
+    url: /category/
+  - title: Статьи (теги)
+    url: /tag/
+
+# Плагин автоматической генерации архивов (входит в белый список GitHub Pages)
+plugins:
+  - jekyll-archives
+
+jekyll-archives:
+  enabled:
+    - categories
+    - tags
+  layout: archive
+  permalinks:
+    category: '/category/:name/'
+    tag: '/tag/:name/'
