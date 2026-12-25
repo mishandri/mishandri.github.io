@@ -4,7 +4,7 @@ layout: post
 permalink: /category/bi-аналитика/
 ---
 <ul>
-{% assign posts = site.categories["Продуктовая аналитика"] | sort: "date" %}
+{% assign posts = site.categories["BI аналитика"] | sort: "date" %}
 {% for post in posts %}
   <li><a href="{{ post.url }}">{{ post.title }}</a> - {{ post.date | date: "%d.%m.%Y" }}</li>
 {% endfor %}
