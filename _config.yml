@@ -25,16 +25,3 @@ navigation:
     url: /category/
   - title: Статьи (теги)
     url: /tag/
-
-# Плагин автоматической генерации архивов (входит в белый список GitHub Pages)
-plugins:
-  - jekyll-archives
-
-jekyll-archives:
-  enabled:
-    - categories
-    - tags
-  layout: archive
-  permalinks:
-    category: '/category/:name/'
-    tag: '/tag/:name/'
