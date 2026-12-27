@@ -5,7 +5,7 @@ permalink: /articles/data-analytics/
 ---
 <h4>Data analytics</h4>
 <ul>
-{% assign posts = site.categories["Аналитика данных"] | sort: "date" %}
+{% assign posts = site.categories["Data analytics"] | sort: "date" %}
 {% for post in posts %}
   <li><a href="{{ post.url }}">{{ post.title }}</a> - {{ post.date | date: "%d.%m.%Y" }}</li>
 {% endfor %}
