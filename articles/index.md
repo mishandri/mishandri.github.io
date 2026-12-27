@@ -3,7 +3,7 @@ layout: default
 title: "Category"
 permalink: /articles/
 ---
-<h3><a href="/">← На главную</a></h3>
+<h3><a href="/">← Main</a></h3>
 <p>
   <a href="https://github.com/mishandri">
     <img src="https://img.shields.io/badge/GitHub-mishandri-181717?style=for-the-badge&logo=github" alt="GitHub">
@@ -27,7 +27,7 @@ permalink: /articles/
     <img src="https://img.shields.io/badge/DataLens-Portfolio-FF7800?style=for-the-badge&logo=yandex" alt="DataLens">
   </a>
 </p>
-<h4>Все категории</h4>
+<h4>Categories</h4>
 <ul>
 {% for category in site.categories %}
   <li>

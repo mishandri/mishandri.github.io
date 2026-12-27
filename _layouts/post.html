@@ -4,10 +4,10 @@ layout: default
 
 <article class="post">
 <h3>
-  <a href="/">← На главную</a> |
-  <a href="/articles_ru/">Все категории</a>
+  <a href="/">← Main</a> |
+  <a href="/articles/">Categories</a>
   {% if page.categories.size > 0 %}
-    | <a href="/category/{{ page.categories[0] | downcase | replace: ' ', '-' }}/">{{ page.categories[0] }}</a>
+    | <a href="/articles/{{ page.categories[0] | downcase | replace: ' ', '-' }}/">{{ page.categories[0] }}</a>
   {% endif %}
 </h3>
 <p>

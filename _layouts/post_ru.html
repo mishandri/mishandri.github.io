@@ -7,7 +7,7 @@ layout: default
   <a href="/">← На главную</a> |
   <a href="/articles_ru/">Все категории</a>
   {% if page.categories.size > 0 %}
-    | <a href="/category/{{ page.categories[0] | downcase | replace: ' ', '-' }}/">{{ page.categories[0] }}</a>
+    | <a href="/articles_ru/{{ page.categories[0] | downcase | replace: ' ', '-' }}/">{{ page.categories[0] }}</a>
   {% endif %}
 </h3>
 <p>
