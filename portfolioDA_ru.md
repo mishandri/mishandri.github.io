@@ -4,11 +4,9 @@ title: Портфолио
 permalink: /portfolioDA_ru/
 ---
 
-### [About me (EN)](/) | [Обо мне (RU)](/about_ru/) | [Статьи](/category/)
+### [About me (EN)](/) | [Portfolio DA (EN)](/portfolioDA/) | [Portfolio DS/ML (EN)](/portfolioDS/) 
 
-### [Portfolio DA (EN)](/portfolioDA/) | Портфолио DA (RU)
-
-### [Portfolio DS/ML (EN)](/portfolioDS/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/)
+### [Обо мне (RU)](/about_ru/)  | Портфолио DA (RU) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/category/)
 
 ---
 

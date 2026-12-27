@@ -3,9 +3,9 @@ layout: default
 title: Portfolio
 permalink: /portfolioDS/
 ---
-### [About me (EN)](/) | [Обо мне (RU)](/about_ru/) | [Статьи](/category/)
-### [Portfolio DA (EN)](/portfolioDA/) | [Портфолио DA (RU)](/portfolioDA_ru/)
-### Portfolio DS/ML (EN) | [Портфолио DS/ML (RU)](/portfolioDS_ru/)
+### [About me (EN)](/) | [Portfolio DA (EN)](/portfolioDA/) | Portfolio DS/ML (EN) 
+
+### [Обо мне (RU)](/about_ru/)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/category/)
 
 ---
 

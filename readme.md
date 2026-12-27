@@ -1,6 +1,6 @@
 ### About me (EN) | [Portfolio DA (EN)](/portfolioDA/) | [Portfolio DS/ML (EN)](/portfolioDS/) 
 
-### [Обо мне (RU)](/about_ru/) | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/category/)
+### [Обо мне (RU)](/about_ru/)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/category/)
 
 # CV (Resume)
 
