@@ -31,7 +31,7 @@ permalink: /articles_ru/
 <ul>
 {% for category in site.categories %}
   <li>
-    <a href="/category/{{ category[0] | slugify }}/">{{ category[0] }}</a>
+    <a href="/articles_ru/{{ category[0] | slugify }}/">{{ category[0] }}</a>
   </li>
 {% endfor %}
 </ul>
