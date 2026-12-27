@@ -25,3 +25,6 @@ navigation:
     url: /articles_ru/
   - title: Articles
     url: /articles/
+
+
+encoding: UTF-8
