@@ -6,7 +6,7 @@ permalink: /portfolioDA_ru/
 
 ### [About me (EN)](/) | [Portfolio DA (EN)](/portfolioDA/) | [Portfolio DS/ML (EN)](/portfolioDS/) | [Articles (EN)](/articles/)
 
-### [Обо мне (RU)](/about_ru/)  | Портфолио DA (RU) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи (RU)](/articles_ru/)
+### [Обо мне (RU)](/about_ru/)&nbsp;  | Портфолио DA (RU) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи (RU)](/articles_ru/)
 
 ---
 

@@ -5,7 +5,7 @@ permalink: /about_ru/
 ---
 ### [About me (EN)](/) | [Portfolio DA (EN)](/portfolioDA/) | [Portfolio DS/ML (EN)](/portfolioDS/) | [Articles (EN)](/articles/)
 
-### Обо мне (RU)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи (RU)](/articles_ru/)
+### Обо мне (RU)&nbsp;  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи (RU)](/articles_ru/)
 
 # Резюме
 
