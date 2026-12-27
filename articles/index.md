@@ -27,6 +27,8 @@ permalink: /articles/
     <img src="https://img.shields.io/badge/DataLens-Portfolio-FF7800?style=for-the-badge&logo=yandex" alt="DataLens">
   </a>
 </p>
+{% assign posts = site.posts | where_exp: "p", "p.path contains 'articles/'" %}
+{% assign categories = posts | map: "categories" | join: "," | split: "," | uniq | sort %}
 <h4>Categories</h4>
 <ul>
 {% for category in site.categories %}
