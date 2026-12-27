@@ -3,6 +3,7 @@ layout: post
 # title: "BI аналитика"
 permalink: /category/bi-аналитика/
 ---
+<h4>BI аналитика</h4>
 <ul>
 {% assign posts = site.categories["BI аналитика"] | sort: "date" %}
 {% for post in posts %}
