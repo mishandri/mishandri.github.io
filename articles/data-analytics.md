@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: post
 # title: "Аналитика данных"
 permalink: /articles/data-analytics/
 ---

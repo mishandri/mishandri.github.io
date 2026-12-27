@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: post
 # title: "BI аналитика"
 permalink: /articles/bi-analytics/
 ---

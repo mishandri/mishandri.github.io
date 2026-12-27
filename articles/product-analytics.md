@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: post
 # title: "Продуктовая аналитика"
 permalink: /articles/product-analytics/
 ---
