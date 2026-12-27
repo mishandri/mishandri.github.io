@@ -1,7 +1,7 @@
 ---
-layout: post
+layout: posts
 # title: "Продуктовая аналитика"
-permalink: /category/продуктовая-аналитика/
+permalink: /articles/product-analytics/
 ---
 <h4>Продуктовая аналитика</h4>
 <ul>

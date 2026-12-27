@@ -3,9 +3,9 @@ layout: default
 title: Обо мне
 permalink: /about_ru/
 ---
-### [About me (EN)](/) | [Portfolio DA (EN)](/portfolioDA/) | [Portfolio DS/ML (EN)](/portfolioDS/) 
+### [About me (EN)](/) | [Portfolio DA (EN)](/portfolioDA/) | [Portfolio DS/ML (EN)](/portfolioDS/) | [Articles (EN)](/articles/)
 
-### Обо мне (RU)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/category/)
+### Обо мне (RU)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/articles_ru/)
 
 # Резюме
 

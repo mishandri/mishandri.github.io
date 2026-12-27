@@ -1,9 +1,8 @@
 ---
 layout: default
 title: "Категории"
-permalink: /category/
+permalink: /articles_ru/
 ---
-
 <h3><a href="/">← На главную</a></h3>
 <p>
   <a href="https://github.com/mishandri">

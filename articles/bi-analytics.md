@@ -1,7 +1,7 @@
 ---
-layout: post
+layout: posts
 # title: "BI аналитика"
-permalink: /category/bi-аналитика/
+permalink: /articles/bi-analytics/
 ---
 <h4>BI аналитика</h4>
 <ul>

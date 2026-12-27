@@ -21,7 +21,7 @@ navigation:
     url: /portfolioDA_ru/    
   - title: Портфолио Дата-сайентиста (RU)
     url: /portfolioDS_ru/  
-  - title: Статьи (категории)
-    url: /category/
-  - title: Статьи (теги)
-    url: /tag/
+  - title: Статьи (RU)
+    url: /articles_ru/
+  - title: Articles
+    url: /articles/

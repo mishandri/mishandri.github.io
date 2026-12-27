@@ -4,9 +4,9 @@ title: Portfolio
 permalink: /portfolioDA/
 ---
 
-### [About me (EN)](/) | Portfolio DA (EN) | [Portfolio DS/ML (EN)](/portfolioDS/) 
+### [About me (EN)](/) | Portfolio DA (EN) | [Portfolio DS/ML (EN)](/portfolioDS/) | [Articles (EN)](/articles/)
 
-### [Обо мне (RU)](/about_ru/)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/category/)
+### [Обо мне (RU)](/about_ru/)  | [Портфолио DA (RU)](/portfolioDA_ru/) | [Портфолио DS/ML (RU)](/portfolioDS_ru/) | [Статьи](/articles_ru/)
 
 ---
 
