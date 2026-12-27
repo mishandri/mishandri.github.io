@@ -4,7 +4,7 @@ title: "Категории"
 permalink: /category/
 ---
 
-<h3><a href="/">← На главную</a> | <a href="/category/">Все категории</a></h3>
+<h3><a href="/">← На главную</a></h3>
 <ul>
 {% for category in site.categories %}
   <li>
