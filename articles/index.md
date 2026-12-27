@@ -27,13 +27,13 @@ permalink: /articles/
     <img src="https://img.shields.io/badge/DataLens-Portfolio-FF7800?style=for-the-badge&logo=yandex" alt="DataLens">
   </a>
 </p>
-{% assign posts = site.posts | where_exp: "p", "p.path contains 'articles/'" %}
-{% assign categories = posts | map: "categories" | join: "," | split: "," | uniq | sort %}
+{% assign en_posts = site.posts | where_exp: "p", "p.path contains '_posts/en/'" %}
+{% assign categories = en_posts | map: "categories" | join: "," | split: "," | uniq | sort %}
 <h4>Categories</h4>
 <ul>
-{% for category in site.categories %}
+{% for category in categories %}
   <li>
-    <a href="/articles/{{ category[0] | slugify }}/">{{ category[0] }}</a>
+    <a href="/articles/{{ category | slugify }}/">{{ category }}</a>
   </li>
 {% endfor %}
 </ul>
