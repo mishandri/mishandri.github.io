@@ -1,125 +1,125 @@
 ---
 layout: post
-title: "Продуктовые вопросы"
+title: "Product Questions"
 categories: [Product analytics]
-tags: [ProductAnalytics, DataAnalytics, Карьера, Аналитика]
+tags: [ProductAnalytics, DataAnalytics, Career, Analytics]
 ---
-### Вопрос — интерфейс между решением и данными
+### A question is the interface between a decision and data
 
-Плохой вопрос «почему упал retention?» может неделями занимать команду. Хороший начинается с решения: «нужно ли откатывать новый онбординг?», «резать ли канал с дешёвым трафиком?».
+A vague question such as "why did retention drop?" can keep a team busy for weeks. A good question starts with the decision: "Should we roll back the new onboarding?" "Should we cut the low-cost traffic channel?"
 
-Хороший вопрос:
+A good question:
 
-- называет решение и альтернативы;
-- задаёт базу, период и точность, которых достаточно для выбора;
-- допускает ответ «нет» или «данных недостаточно»;
-- учитывает цену ошибки: что будет, если мы ошиблись?
+- names the decision and the alternatives;
+- specifies the baseline, time period, and precision sufficient for making the choice;
+- allows for the answer "no" or "not enough data";
+- accounts for the cost of error: what happens if we are wrong?
 
-> Хороший вопрос — тот, на который можно ответить «нет», и это изменит действие.
+> A good question is one you can answer "no" to, and that answer will change the action.
 
-### Пять типов вопросов
+### Five types of questions
 
-| Тип                         | Пример                                       | Чем отвечают / как решают                                          |
+| Type | Example | How it is answered / resolved |
 | ------------------------------ | -------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Диагностический | где просадка?                           | воронка, когорты, сегменты, сверка                         |
-| Причинный             | помог ли релиз?                        | A/B, квазиэксперимент                                                  |
-| Прогнозный           | сколько придёт в Q3?                 | baseline, сценарии, модель                                               |
-| Оценочный             | насколько удобно и понятно? | интервью, юзабилити, опрос                                       |
-| Приоритетный       | что делать первым?                  | эффект × уверенность / стоимость с учётом срока |
+| Diagnostic | Where is the drop? | Funnel, cohorts, segments, reconciliation |
+| Causal | Did the release help? | A/B test, quasi-experiment |
+| Forecast | How many will come in Q3? | Baseline, scenarios, model |
+| Evaluative | How convenient and clear is it? | Interviews, usability testing, surveys |
+| Prioritization | What should we do first? | Impact × confidence / cost, adjusted for time horizon |
 
-Смешение типов — источник споров: от описательного вопроса требуют доказать причину, а на причинный отвечают красивым графиком.
+Mixing question types is a source of debate: a descriptive question is asked to prove causality, while a causal question is answered with a pretty chart.
 
-### Лесенка вопросов
+### Question ladder
 
-На примере «retention упал»:
+Using "retention dropped" as an example:
 
-1. **Что случилось?** D30 упал с 35% до 30% (5 п.п., ≈14% относительно) за март; проверяем, не изменилось ли определение активности.
-2. **Где?** Смотрим когорты, каналы, платформы и шаги активации.
-3. **Почему?** Формулируем гипотезы о механизме: новый экран, качество трафика, сезонность.
-4. **Что делать?** Откатить, доработать, изменить канал или собрать больше данных.
-5. **Как проверить?** A/B, поэтапный запуск или контрольная когорта; метрика и guardrails.
+1. **What happened?** D30 fell from 35% to 30% (5 pp, ≈14% relative) in March; check whether the definition of activity changed.
+2. **Where?** Examine cohorts, channels, platforms, and activation steps.
+3. **Why?** Formulate hypotheses about the mechanism: a new screen, traffic quality, seasonality.
+4. **What should we do?** Roll back, iterate, change the channel, or collect more data.
+5. **How do we verify?** A/B test, phased rollout, or holdout cohort; metric and guardrails.
 
-Не перескакивайте с уровня 1 на 3: до диагностики причины — это только версии.
+Do not jump from level 1 to level 3: before diagnosing the cause, those are just hypotheses.
 
-### Кейс: «retention упал, разберись»
+### Case: "retention dropped, figure out why"
 
-1. **Ситуация:** PM просит срочно найти причину падения D30.
-2. **Уточняем решение:** если виноват онбординг — чиним или откатываем; если канал — пересматриваем закупку.
-3. **Проверяем артефакты:** не менялись ли окно, определение активности, доля новых когорт.
-4. **Сужаем:** просадка только у мартовских когорт из платного трафика, после релиза онбординга.
-5. **Механизм:** пользователи не доходят до ключевого действия на новом шаге.
-6. **Проверка фикса:** A/B или поэтапный запуск на новых пользователях; guardrail — доля ошибок и отток.
+1. **Situation:** The PM asks for an urgent root cause of the D30 drop.
+2. **Clarify the decision:** If onboarding is the culprit, fix or roll it back; if the channel is the culprit, revisit acquisition spend.
+3. **Check artifacts:** Has the window, activity definition, or share of new cohorts changed?
+4. **Narrow down:** The drop is only among March cohorts from paid traffic, after the onboarding release.
+5. **Mechanism:** Users do not reach the key action on the new step.
+6. **Verify the fix:** A/B test or phased rollout with new users; guardrails: error rate and churn.
 
-> Сильный вопрос сужает пространство поиска, а не расширяет его.
+> A strong question narrows the search space rather than expanding it.
 
-### Декомпозиция вопроса
+### Question decomposition
 
-Большой вопрос разбивают на части, для каждой из которых можно получить ответ.
+A large question is broken down into parts, each of which can be answered.
 
-- **DAU** = новые + удержавшиеся + вернувшиеся.
+- **DAU** = new + retained + returning users.
 
-> Группы не пересекаются. Удержавшиеся — были вчера и сегодня; вернувшиеся — не было вчера. Для управленческих решений «вернувшихся» стоит разделить на короткий возврат и реактивацию (не было N дней, N фиксируем явно).
+> The groups do not overlap. Retained users were active yesterday and today; returning users were not active yesterday. For management decisions, "returning" users should be split into short-term return and reactivation (inactive for N days, with N explicitly defined).
 
-- **Выручка** = DAU × конверсия в платящих × ARPPU.
+- **Revenue** = DAU × conversion to paying × ARPPU.
 
-> Все три компонента — на одном окне (день или месяц). ARPPU = выручка / платящие (считаем на платящих, а не на всех активных).
+> All three components must use the same window (day or month). ARPPU = revenue / paying users (calculated per paying user, not per all active users).
 
-- **Конверсия в оплату** = конверсия (визит → корзина) × конверсия (корзина → оплата).
+- **Paid conversion** = conversion (visit → cart) × conversion (cart → payment).
 
-> Обе конверсии — по одной единице счёта: либо обе по визитам, либо обе по пользователям. Не смешивать пользователей с визитами.
+> Both conversions must use the same unit of analysis: either both by visits or both by users. Do not mix users with visits.
 
-- **Retention когорты** = доля активированных × возвращение активированных после активации.
+- **Cohort retention** = activation rate × post-activation return rate of activated users.
 
-> Обе доли — от одной когорты. Это retention от активации; если D30 считается от регистрации, это другая метрика — точку отсчёта фиксируем явно.
+> Both rates apply to the same cohort. This is retention from activation; if D30 is calculated from registration, that is a different metric—define the starting point explicitly.
 
-### Гипотеза — ставка с критерием
+### A hypothesis is a bet with a criterion
 
-Мы считаем, что *[изменение]* вызовет *[эффект]* у *[сегмент]* за *[срок]*, потому что *[механизм]*. Опровергнет это: *[результат]*. Проверяем: *[метод]*, guardrails: *[...]*, бизнес-порог: *[минимальный эффект, ради которого стоит внедрить]*, MDE теста: *[что тест способен обнаружить при данной выборке]*.
+We believe that *[change]* will cause *[effect]* among *[segment]* within *[timeframe]*, because *[mechanism]*. It will be refuted by: *[result]*. We will test it with: *[method]*, guardrails: *[...]*, business threshold: *[minimum effect worth implementing]*, test MDE: *[what the test can detect with the given sample size]*.
 
-**Хорошая гипотеза:** «Мы считаем, что *сокращение онбординга с 5 до 3 шагов* вызовет *рост активации на 3–5 п.п.* у *новых пользователей* за *2 недели*, потому что *меньше отвала на регистрации*. Опровергнет это: *рост активации меньше бизнес-порога (3 п.п.) либо срабатывание guardrail (рост доли ошибок)*. Проверяем: *A/B на новых пользователях*, guardrails: *доля ошибок и отток*, бизнес-порог: *3 п.п.*, MDE теста: *2 п.п.*».
+**Good hypothesis:** "We believe that *shortening onboarding from 5 to 3 steps* will cause *a 3–5 pp increase in activation* among *new users* within *2 weeks*, because *fewer users drop off during registration*. It will be refuted by: *an activation increase below the business threshold (3 pp) or a guardrail breach (higher error rate)*. We will test it with: *an A/B test on new users*, guardrails: *error rate and churn*, business threshold: *3 pp*, test MDE: *2 pp*."
 
-> Важно: MDE — свойство дизайна теста (выборка, α, мощность), а не желаемый эффект. Если MDE больше бизнес-порога, тест не поймает значимый эффект — нужна большая выборка или другой дизайн.
+> Important: MDE is a property of the test design (sample size, α, power), not a desired effect. If the MDE is larger than the business threshold, the test will not detect a meaningful effect—you need a larger sample or a different design.
 
-**Плохая гипотеза:** «улучшить онбординг».
+**Bad hypothesis:** "improve onboarding."
 
-> Если вы не можете назвать результат, который опровергнет гипотезу, это не гипотеза, а убеждение.
+> If you cannot name the result that would refute your hypothesis, it is not a hypothesis—it is a belief.
 
-### Сколько анализа достаточно
+### How much analysis is enough
 
-Глубина зависит от цены ошибки и стоимости ответа.
+Depth depends on the cost of error and the cost of getting an answer.
 
-| Ситуация                                                 | Что делать                                                                                                           |
+| Situation | What to do |
 | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Решение обратимо, ответ дешёвый       | быстрый срез, решаем и двигаемся                                                                   |
-| Решение дорогое, проверка возможна | A/B или поэтапный запуск                                                                                    |
-| Проверка долгая или невозможна        | интервью + прокси-метрики + контрольные точки                                            |
-| Ошибка необратима                                | инвестировать в дизайн, данные и внешнюю проверку                                   |
-| Данных нет, решение срочное               | принять с явным допущением, зафиксировать метрику и дату пересмотра |
+| Decision is reversible, answer is cheap | Quick snapshot; decide and move on |
+| Decision is expensive, testing is feasible | A/B test or phased rollout |
+| Testing is slow or impossible | Interviews + proxy metrics + checkpoints |
+| Error is irreversible | Invest in design, data, and external validation |
+| No data, urgent decision | Decide with explicit assumptions; record the metric and review date |
 
-Идеальный ответ за месяц хуже хорошего ответа за день, если решение обратимо. Для необратимых решений цена ожидания оправдана.
+An ideal answer in a month is worse than a good answer in a day when the decision is reversible. For irreversible decisions, the cost of waiting is justified.
 
-### Семь вопросов до SQL
+### Seven questions before SQL
 
-- Есть ли данные под этот вопрос и какого они качества: свежесть, полнота, дубли?
-- Какое решение изменится от ответа и что мы сделаем при каждом исходе?
-- Что уже известно и какие убеждения мы проверяем?
-- Какая точность нужна: направление, порядок величины или конкретные п.п.?
-- Кто в базе, какое окно и что считаем активностью?
-- Что могло измениться в данных, продукте или среде?
-- Какое доказательство убедит скептика и что его опровергнет?
+- Do we have data for this question, and what is its quality: freshness, completeness, duplicates?
+- Which decision will change based on the answer, and what will we do in each scenario?
+- What do we already know, and which beliefs are we testing?
+- What precision is needed: direction, order of magnitude, or specific percentage points?
+- Who is in the base, what is the window, and what counts as activity?
+- What could have changed in the data, product, or environment?
+- What evidence would convince a skeptic, and what would refute it?
 
-Если на первые два нет ответа, не открывайте SQL: вы рискуете получить аккуратный ответ не на тот вопрос.
+If the first two questions have no answers, do not open SQL: you risk producing a rigorous answer to the wrong question.
 
-### Антипаттерны формулировки вопроса
+### Anti-patterns in question framing
 
-- «Почему упало?» без базы, периода и решения — бесконечный поиск.
-- «Подтверди, что фича работает» — поиск подтверждения вместо проверки.
-- «Сделай срез X» без развилки — отчёт ради отчёта.
-- Вопрос, на который нет данных, без плана их собрать.
-- Вопрос сформулирован под уже готовый ответ — аналитик знает, что хочет услышать, и подбирает формулировку.
-- Смешение типов: описательному вопросу приписывают причинность.
-- Одинаковая глубина для обратимых и необратимых решений.
-- Ответ «средняя выросла» без сегментов, когорт и guardrails.
-- Метрика без владельца и guardrails — вопрос хороший, но ответ не станет решением.
+- "Why did it drop?" with no baseline, period, or decision—an endless search.
+- "Confirm that the feature works"—confirmation seeking instead of testing.
+- "Pull data for X" with no decision fork—a report for the sake of a report.
+- A question for which there is no data and no plan to collect it.
+- A question framed around a predetermined answer—the analyst knows what they want to hear and shapes the wording accordingly.
+- Mixing types: attributing causality to a descriptive question.
+- Applying the same depth to reversible and irreversible decisions.
+- An answer like "the average went up" without segments, cohorts, and guardrails.
+- A metric with no owner and no guardrails—a good question, but the answer will not become a decision.
 
-> Вопрос стоит формулировать так, чтобы ответ изменил действие, а не просто удовлетворил любопытство.
+> Frame the question so that the answer changes an action rather than merely satisfying curiosity.

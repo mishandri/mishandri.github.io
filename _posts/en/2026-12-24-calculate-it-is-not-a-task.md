@@ -1,77 +1,77 @@
 ---
 layout: post
-title: "«Посчитай» — это не задача"
+title: '"Calculate It" Is Not a Task'
 categories: [Product analytics]
-tags: [ProductAnalytics, DataAnalytics, Карьера, Аналитика]
+tags: [ProductAnalytics, DataAnalytics, Career, Analytics]
 ---
-### Почему «посчитай» опасно
+### Why "calculate it" is dangerous
 
-«Посчитай выручку за март» звучит понятно, пока два аналитика не принесут две разные цифры. Не заданы знаменатель, период, зерно, фильтры и — главное — решение, которое зависит от ответа.
+"Calculate revenue for March" sounds clear—until two analysts come back with two different numbers. The denominator, period, grain, filters, and—most importantly—the decision that depends on the answer are not defined.
 
-Без этого любой результат легко объявить неверным: «я имел в виду другое».
+Without these, any result can easily be dismissed as wrong: "I meant something else."
 
-### Пять вопросов до расчёта
+### Five questions before calculating
 
-| Вопрос                                                    | Зачем                                             | Пример ответа                     |
+| Question | Why it matters | Example answer |
 | --------------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------- |
-| Какое решение примем?                         | задаёт нужную точность и срез | откатить ли скидку 15%        |
-| Что считаем и на каком зерне?            | задаёт числитель и строку        | заказы, не позиции             |
-| За какой период и с чем сравниваем? | защищает от сезонности             | март к февралю, недели 1–4 |
-| Какие исключения?                                | убирает шум                                  | боты, сотрудники, тесты    |
-| Какая точность достаточна?               | ограничивает объём работы       | оценка ±1 п.п.                       |
+| What decision will we make? | Defines the required precision and slice | Whether to roll back a 15% discount |
+| What are we counting, and at what grain? | Defines the numerator and the row | Orders, not line items |
+| Over what period, and compared with what? | Protects against seasonality | March vs. February, weeks 1–4 |
+| What are the exclusions? | Removes noise | Bots, employees, tests |
+| What precision is sufficient? | Limits the scope of work | Estimate ±1 pp |
 
-### Формула постановки
+### A formula for framing the task
 
-Хорошая задача помещается в одну фразу:
+A well-defined task fits into one sentence:
 
-**Решение + метрика + срез + срок.**
+**Decision + metric + slice + deadline.**
 
-Пример: «До конца недели решаем, откатывать ли скидку на категорию А; нужна выручка и маржа по неделям марта в сравнении с февралём, без возвратов и B2B; допустима погрешность в 1–2%».
+Example: "By the end of the week, we need to decide whether to roll back the discount on category A; we need revenue and margin by week for March compared with February, excluding returns and B2B; a 1–2% margin of error is acceptable."
 
-### Пример: конверсия в первый заказ
+### Example: conversion to first order
 
-Запрос звучал так: «посчитай конверсию в первый заказ». После уточнения:
+The request was: "calculate conversion to first order." After clarification:
 
-1. **Объект:** пользователи, зарегистрированные в марте.
-2. **Числитель:** совершившие первый заказ в течение 30 дней.
-3. **Знаменатель:** все зарегистрированные за тот же период, кроме ботов и сотрудников.
-4. **Сравнение:** когорта февраля, тот же горизонт 30 дней.
-5. **Зачем:** решаем, менять ли приветственную скидку.
+1. **Entity:** users registered in March.
+2. **Numerator:** users who placed their first order within 30 days.
+3. **Denominator:** all users registered during the same period, excluding bots and employees.
+4. **Comparison:** February cohort, same 30-day horizon.
+5. **Purpose:** decide whether to change the welcome discount.
 
-### Шаблон договорённости
+### Agreement template
 
-#### Собранные ответы стоит зафиксировать до расчёта:
+#### Document the answers before calculating:
 
-- **Вопрос:** что именно хотим узнать.
-- **Решение и владелец:** кто и что сделает с ответом.
-- **Определение метрики:** формула, зерно, окно, исключения.
-- **Разрезы:** сегменты, каналы, устройства, география.
-- **Проверка:** с чем сверяем и как поймём, что цифра странная.
-- **Срок и формат:** когда и в каком виде нужен ответ.
+- **Question:** what exactly do we want to know?
+- **Decision and owner:** who will do what with the answer?
+- **Metric definition:** formula, grain, window, exclusions.
+- **Breakdowns:** segments, channels, devices, geography.
+- **Validation:** what we reconcile against and how we will know the number looks off.
+- **Deadline and format:** when and in what form the answer is needed.
 
-#### Где спрятан объём работы
+#### Where hidden scope creeps in
 
-- **«Просто ещё разрез».** Каждый новый разрез — новая проверка данных и объяснение.
-- **«Как в прошлом отчёте».** Старый отчёт мог быть ошибочным; лучше сверить логику.
-- **«Всё, что найдёшь».** Исследование без критерия остановки тянется бесконечно.
-- **«К завтрашнему утру».** Срочность и качество — компромисс, который стоит обсудить до старта.
+- **"Just one more breakdown."** Every new breakdown requires additional data validation and explanation.
+- **"Same as the last report."** The old report may have been wrong; better verify the logic.
+- **"Everything you can find."** Research without a stopping criterion drags on indefinitely.
+- **"By tomorrow morning."** Urgency and quality are a trade-off that should be discussed before starting.
 
-> Письменная фиксация на пять строк экономит дни споров потом.
-> Если задача не помещается в одну фразу «решение — метрика — срез — срок», она ещё не готова.
+> Five lines of written documentation save days of debate later.
+> If the task does not fit into one sentence—"decision—metric—slice—deadline"—it is not ready yet.
 
-### Частые ошибки
+### Common mistakes
 
-- Уточнять «что считать» и забыть спросить «зачем».
-- Задавать вопросы после того, как цифра уже посчитана.
-- Соглашаться на расплывчатое «примерно» и потом спорить о десятых долях.
-- Молча подменять метрику, когда данные не позволяют её посчитать.
+- Clarifying "what to count" while forgetting to ask "why."
+- Asking questions after the number has already been calculated.
+- Agreeing to a vague "approximately" and then arguing over tenths of a percent.
+- Silently substituting a metric when the data does not allow calculating the requested one.
 
-### Чек-лист принятия задачи
+### Task intake checklist
 
-- Понятно, какое решение изменится от ответа?
-- Записаны формула, период, зерно и исключения?
-- Есть сравнение: с прошлым периодом, планом или контрольной группой?
-- Названа достаточная точность и срок?
-- Согласовано, что делать, если данные окажутся плохими?
+- Is it clear which decision will change based on the answer?
+- Are the formula, period, grain, and exclusions documented?
+- Is there a comparison: prior period, target, or control group?
+- Are the required precision and deadline stated?
+- Is it agreed what to do if the data turns out to be poor?
 
-> Сначала договоритесь, что именно узнаете, и только потом беритесь считать.
+> First agree on what exactly you will learn; only then start calculating.

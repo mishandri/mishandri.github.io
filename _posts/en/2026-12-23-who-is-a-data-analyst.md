@@ -1,82 +1,82 @@
 ---
 layout: post
-title: "Кто такой аналитик данных?"
+title: "Who Is a Data Analyst?"
 categories: [Data analytics]
-tags: [DataAnalytics, Карьера, Аналитика, Аналитик данных]
+tags: [DataAnalytics, Career, Analytics, Data Analyst]
 ---
-### Что покупает бизнес
+### What the business is buying
 
-**Аналитик данных (DA)** превращает сырые данные в ответ на рабочий вопрос: что происходит, почему и что с этим делать. Работу измеряют не числом отчётов, а решениями, которые на них опираются.
+**A data analyst (DA)** turns raw data into an answer to a business question: what is happening, why, and what to do about it. The work is measured not by the number of reports but by the decisions that rely on them.
 
-| Вопрос бизнеса           | Что делает DA                                          | Результат                                           |
+| Business question | What the DA does | Outcome |
 | ------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------ |
-| Выручка упала на 8%     | проверяет данные, сегменты, каналы | гипотеза причины и следующий шаг |
-| Стоит ли менять цену | считает эластичность и сценарии     | диапазон эффекта и риски                |
-| Где терять клиентов  | строит воронку и когорты                   | точка потерь и её масштаб               |
+| Revenue fell by 8% | Validates the data, segments, and channels | Hypothesized cause and next step |
+| Should we change the price? | Calculates elasticity and scenarios | Range of impact and risks |
+| Where are we losing customers? | Builds funnel and cohort analyses | Point of loss and its scale |
 
-> Если после разбора никто ничего не меняет, это была не аналитика, а пересказ таблицы.
+> If no one changes anything after the analysis, it was not analytics—it was a retelling of a table.
 
-### Чем отличается от BI и PA
+### How a DA differs from BI and PA
 
-Роли различаются не инструментами, а типом решения и повторяемостью работы.
+Roles differ not by tools but by the type of decision and the repeatability of the work.
 
-| Роль | Задача                                                         | Типичный результат                   |
+| Role | Objective | Typical output |
 | -------- | -------------------------------------------------------------------- | ----------------------------------------------------- |
-| DA       | разовый разбор под конкретный вопрос | ответ, расчёт, рекомендация    |
-| BI       | поток отчётности и единые метрики       | дашборд, семантический слой   |
-| PA       | выбор в продукте и проверка эффекта    | метрика решения, эксперимент |
-| DE       | доставка и качество данных                    | пайплайны, витрины, SLA               |
+| DA | One-off analysis for a specific question | Answer, calculation, recommendation |
+| BI | Ongoing reporting and unified metrics | Dashboard, semantic layer |
+| PA | Product decisions and effect validation | Decision metric, experiment |
+| DE | Data delivery and quality | Pipelines, data marts, SLAs |
 
-В маленькой команде один человек закрывает несколько ролей, но ответственность стоит проговорить: кто отвечает за цифру, кто за решение, кто за пайплайн.
+In a small team, one person may cover several roles, but responsibilities should be stated explicitly: who owns the number, who owns the decision, and who owns the pipeline.
 
-### Одна задача — три взгляда
+### One problem, three perspectives
 
-Пример: «выручка упала на 8% за неделю».
+Example: "revenue fell by 8% in a week."
 
-1. **BI** показывает на дашборде, где и когда просело.
-2. **PA** решает, надо ли менять онбординг или цену, и готовит эксперимент.
-3. **DA** проверяет, не артефакт ли это: свежесть данных, возвраты, структура трафика, сегменты.
+1. **BI** shows on the dashboard where and when the drop occurred.
+2. **PA** decides whether to change onboarding or pricing and designs an experiment.
+3. **DA** checks whether this is an artifact: data freshness, returns, traffic mix, segments.
 
-Часто просадка объясняется проще всего: проблема в распределении маркетинговых ресурсов или не догрузилась витрина. Найти это — задача DA.
+Often the drop has a simple explanation: the marketing budget allocation changed or the data mart failed to refresh. Finding this is the DA's job.
 
-### Инструменты подчинены методу
+### Tools serve the method
 
-- **SQL** — основной язык выборки и агрегации, на нём живёт большая часть разборов.
-- **Python или R** — когда нужны статистика, моделирование или сложная трансформация.
-- **Excel и BI** — для быстрой проверки и подачи результата.
+- **SQL** is the primary language for querying and aggregating data; most analyses run on it.
+- **Python or R**—when statistics, modeling, or complex transformations are required.
+- **Excel and BI**—for quick validation and presenting results.
 
-Сила не в списке технологий, а в связке: понять вопрос, выбрать достаточный метод, проверить допущения, объяснить вывод.
+Strength lies not in the list of technologies but in the combination: understanding the question, choosing a sufficient method, validating assumptions, and explaining the conclusion.
 
-### Признаки зрелой работы
+### Signs of mature work
 
-- **Есть развилка.** До расчёта понятно, какие решения возможны и что изменится от ответа.
-- **Есть контракт.** Зафиксированы определение метрики, период, фильтры и владелец числа.
-- **Есть проверка.** Цифра сверена с источником или альтернативным срезом.
-- **Есть границы.** Названы допущения, неопределённость и что может отменить вывод.
-- **Есть следующий шаг.** Понятно, кто и что делает с результатом.
+- **There is a decision fork.** Before calculating, it is clear which decisions are possible and what will change based on the answer.
+- **There is a contract.** The metric definition, period, filters, and owner of the number are documented.
+- **There is validation.** The number is reconciled against the source or an alternative cut.
+- **There are boundaries.** Assumptions, uncertainty, and what could invalidate the conclusion are stated.
+- **There is a next step.** It is clear who will do what with the result.
 
-### Частые ошибки
+### Common mistakes
 
-- **Отчёт вместо ответа.** Заказчик просит «посчитать», а получает просто число или дашборд без вывода.
-- **Идеальные данные вместо достаточных.** Ждать выверенную витрину неделю, когда решение нужно завтра.
-- **Работа в вакууме.** Считать без разговора с тем, кто примет решение.
-- **Тишина о допущениях.** Вывод звучит категоричнее, чем позволяют данные.
+- **A report instead of an answer.** The requester asks to "calculate" and gets a number or a dashboard without a conclusion.
+- **Perfect data instead of sufficient data.** Waiting a week for a fully validated data mart when the decision is needed tomorrow.
+- **Working in a vacuum.** Calculating without talking to the person who will make the decision.
+- **Silence about assumptions.** The conclusion sounds more definitive than the data allows.
 
-### Когда разбор не нужен
+### When analysis is not needed
 
-- Решение уже принято и пересматриваться не будет — зафиксируйте допущения и метрику, по которой проверите результат после запуска.
-- Данных нет и в ближайшее время не появится — начните с интервью или небольшого пилота.
-- Просят подтвердить заранее выбранный ответ — честно скажите об этом и предложите проверить альтернативы.
-- Вопрос ни на что не влияет  — это просто отчётность, и стоит прямо сказать, сколько она стоит.
+- The decision has already been made and will not be revisited—record the assumptions and the metric by which you will validate the result after launch.
+- There is no data and none will be available soon—start with interviews or a small pilot.
+- Someone asks you to confirm a predetermined answer—say so honestly and offer to test the alternatives.
+- The question has no impact on anything—it is just reporting, and it is worth stating its cost outright.
 
-> Вовремя остановиться и предложить более дешёвый путь — тоже результат аналитика.
+> Knowing when to stop and propose a cheaper path is also an analytical outcome.
 
-### Чек-лист перед стартом
+### Pre-start checklist
 
-- Какое решение обслуживает вопрос и кто его принимает?
-- Что уже известно и какой ответ изменит планы?
-- Какие данные есть сейчас и какого качества?
-- Какая точность достаточна для этого решения?
-- Как я проверю цифру до того, как её кто-то увидит?
+- Which decision does the question serve, and who makes it?
+- What is already known, and which answer would change the plan?
+- What data is available now, and what is its quality?
+- What precision is sufficient for this decision?
+- How will I validate the number before anyone else sees it?
 
-> Ценность аналитика — в надёжности решений команды, а не в количестве таблиц и графиков.
+> An analyst's value lies in the reliability of the team's decisions, not in the number of tables and charts.

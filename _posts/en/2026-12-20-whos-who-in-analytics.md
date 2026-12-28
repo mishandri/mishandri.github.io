@@ -1,123 +1,123 @@
 ---
 layout: post
-title: "Кто есть кто в аналитике"
+title: "Who's Who in Analytics"
 categories: [Data analytics]
-tags: [ProductAnalytics, DataAnalytics, Карьера, Аналитика]
+tags: [ProductAnalytics, DataAnalytics, Career, Analytics]
 ---
-### Зачем различать аналитиков
+### Why Distinguish Between Analyst Roles
 
-В вакансиях названия похожие, а работа — разная. В одной компании аналитик данных строит отчёты, в другой — проводит продуктовые эксперименты и пишет SQL-витрины. Поэтому полезно понимать, кто на какой вопрос отвечает и кому передавать задачу.
+Job titles look similar, but the work is different. In one company, a data analyst builds reports; in another, they run product experiments and write SQL data marts. That is why it helps to understand who answers which question and whom to hand a task to.
 
-| Роль                  | Главный вопрос                                                                                   |
+| Role | Core question |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| Data Analyst (DA)         | Что и почему происходит в данных?                                                  |
-| Product Analyst (PA)      | Что меняет поведение пользователя и метрики продукта?           |
-| BI Analyst / BI Developer | Как сделать метрики доступными, едиными и наглядными?            |
-| Analytics Engineer (AE)   | Как превратить сырые данные в надёжные и понятные датасеты? |
-| Data Engineer (DE)        | Как доставить данные надёжно и вовремя?                                      |
-| Data Scientist (DS)       | Какую закономерность или модель искать в данных?                     |
-| ML Engineer (MLE)         | Как модель обучить, выкатить и не дать ей деградировать?        |
+| Data Analyst (DA) | What is happening in the data, and why? |
+| Product Analyst (PA) | What changes user behavior and product metrics? |
+| BI Analyst / BI Developer | How do we make metrics accessible, consistent, and clear? |
+| Analytics Engineer (AE) | How do we turn raw data into reliable, well-understood datasets? |
+| Data Engineer (DE) | How do we deliver data reliably and on time? |
+| Data Scientist (DS) | What pattern or model should we look for in the data? |
+| ML Engineer (MLE) | How do we train, deploy, and prevent a model from degrading? |
 
-В небольшой команде несколько ролей может выполнять один человек.
+In a small team, one person may perform several roles.
 
-Бизнес-аналитик (BA) в IT — чаще про требования и процессы, а не про анализ данных.
+In IT, a business analyst (BA) is more often about requirements and processes than about data analysis.
 
-### DA и BI: данные для бизнеса
+### DA and BI: Data for the Business
 
-**Аналитик данных (Data Analyst, DA)**
+**Data Analyst, DA**
 
-- Отвечает на вопросы бизнеса: что произошло, где отклонение, какие сегменты дают вклад.
-- Делает ad hoc-анализ, отчёты и исследования; использует SQL, Excel, Python/pandas, визуализацию.
-- Результат — обоснованный вывод и рекомендация, а не просто таблица с цифрами.
+- Answers business questions: what happened, where the deviation is, which segments contribute.
+- Performs ad hoc analysis, reports, and research; uses SQL, Excel, Python/pandas, and visualization.
+- The output is a well-reasoned conclusion and recommendation, not just a table of numbers.
 
-**BI-аналитик (Business Intelligence, BI)**
+**Business Intelligence, BI**
 
-- Строит управляемую отчётность: дашборды, семантический слой, справочник метрик, права доступа.
-- BI-аналитик сильнее в моделировании данных, DAX и производительности отчётов.
-- Цель — один источник правды и масштабируемые дашборды (Power BI, Tableau, Looker, Superset).
+- Builds governed reporting: dashboards, a semantic layer, a metrics catalog, and access controls.
+- A BI analyst is stronger in data modeling, DAX, and report performance.
+- The goal is a single source of truth and scalable dashboards (Power BI, Tableau, Looker, Superset).
 
-### PA и AE: продукт и надёжные данные
+### PA and AE: Product and Reliable Data
 
-**Продуктовый аналитик (Product Analyst, PA)**
+**Product Analyst, PA**
 
-- Изучает поведение пользователей: воронки, активация, retention, когорты, фичи, A/B-тесты.
-- Связывает изменения продукта с метриками и деньгами; помогает выбрать, что делать, а не только что было.
-- Сильные стороны: SQL, статистика, дизайн экспериментов, продуктовое мышление.
+- Studies user behavior: funnels, activation, retention, cohorts, features, A/B tests.
+- Connects product changes to metrics and revenue; helps decide what to do, not just what happened.
+- Strengths: SQL, statistics, experiment design, product thinking.
 
 **Analytics Engineer (AE)**
 
-- Превращает сырые данные в чистые витрины: dbt/SQL, тесты, документация, версионирование.
-- Стоит между DE и DA/BI: убирает дубли расчётов и разные версии одной метрики.
-- Это не инфраструктура и не дашборды, а слой доверенных данных.
+- Turns raw data into clean data marts: dbt/SQL, tests, documentation, versioning.
+- Sits between DE and DA/BI: eliminates duplicate calculations and conflicting versions of the same metric.
+- This is neither infrastructure nor dashboards—it is the layer of trusted data.
 
-### DE, DS и ML-инженер: инженерия и модели
+### DE, DS, and ML Engineer: Engineering and Models
 
 **Data Engineer (DE)**
 
-- Строит пайплайны: источники → хранилище → витрины; ETL/ELT, оркестрация, качество, SLA.
-- Инструменты: SQL, Python, Airflow/Dagster, Spark, Kafka, облачные DWH.
-- Отвечает за свежесть и надёжность данных, а не за продуктовые выводы.
+- Builds pipelines: sources → storage → data marts; ETL/ELT, orchestration, quality, SLAs.
+- Tools: SQL, Python, Airflow/Dagster, Spark, Kafka, cloud DWHs.
+- Owns data freshness and reliability, not product insights.
 
-**Data Scientist и ML Engineer**
+**Data Scientist and ML Engineer**
 
-- DS ищет закономерности и строит модели: прогноз, сегментация, причинность.
-- ML-инженер доводит модель до прода: serving, feature store, мониторинг дрейфа, переобучение.
-- В маленькой команде эти роли может совмещать один человек.
+- DS looks for patterns and builds models: forecasting, segmentation, causality.
+- An ML engineer takes the model to production: serving, feature store, drift monitoring, retraining.
+- In a small team, one person may cover both roles.
 
-### Как они работают вместе
+### How They Work Together
 
-1. **Вопрос.** Бизнес или PM приносит проблему: упала конверсия, вырос отток, не сходится выручка.
-2. **PA/DA** превращает её в вопрос, метрику и гипотезу; выбирает, какие данные нужны.
-3. **DE** обеспечивает источники, пайплайн и свежесть.
-4. **AE** собирает витрины и проверяет качество.
-5. **DA/BI** делает разрез и дашборд.
-6. **PA** проверяет гипотезу и дизайн эксперимента.
-7. **DS/ML** подключаются, если нужен прогноз или скоринг.
-8. **ML-инженер** выкатывает модель в прод.
-9. **Аналитик** замеряет эффект и следит, чтобы метрика не улучшилась за счёт других.
+1. **Question.** The business or PM brings a problem: conversion dropped, churn increased, revenue does not reconcile.
+2. **PA/DA** turns it into a question, a metric, and a hypothesis; determines which data is needed.
+3. **DE** provides the sources, pipeline, and freshness.
+4. **AE** builds the data marts and validates quality.
+5. **DA/BI** produces the breakdown and dashboard.
+6. **PA** tests the hypothesis and designs the experiment.
+7. **DS/ML** step in if a forecast or scoring is needed.
+8. **ML engineer** deploys the model to production.
+9. **Analyst** measures the effect and ensures the metric does not improve at the expense of others.
 
-> Это одна цепочка: если данных нет или они грязные, ломается любой следующий шаг.
+> This is a single chain: if data is missing or dirty, every subsequent step breaks.
 
-### Аналитик и дата-инженер
+### Analyst and Data Engineer
 
-- **Требования к данным:** аналитик описывает событие, зерно, поля, историю и частоту обновления.
-- **Контракт данных:** для событий и таблиц заранее договариваются о составе полей, форматах и SLA.
-- **Родословная:** важно понимать, откуда пришли данные и какие преобразования с ними делали.
-- **Разделение ответственности:** DE чинит пайплайн, аналитик проверяет логику и интерпретацию.
-- **Общий язык:** дубли, поздние данные, часовые пояса, пропуски и изменения схемы.
-- **Хорошая практика:** заводить проверки качества и документацию, а не тушить пожар в день отчёта.
+- **Data requirements:** the analyst describes the event, grain, fields, history, and refresh frequency.
+- **Data contract:** for events and tables, the field composition, formats, and SLAs are agreed in advance.
+- **Lineage:** it is important to understand where the data came from and what transformations were applied.
+- **Separation of responsibilities:** DE fixes the pipeline; the analyst validates the logic and interpretation.
+- **Shared language:** duplicates, late-arriving data, time zones, missing values, and schema changes.
+- **Good practice:** build quality checks and documentation rather than firefighting on report day.
 
-### Аналитик и ML-инженер
+### Analyst and ML Engineer
 
-- **Задача и метрика:** аналитик помогает понять, что предсказываем и какое действие изменит метрику.
-- **Данные и признаки:** аналитик знает предметную область и помогает проверить разметку и утечки.
-- **Метрики модели:** precision, recall, ROC-AUC и калибровка — их нужно переводить на язык бизнеса.
-- **Эксперимент:** дизайн A/B, uplift и контрольная группа важнее, чем красивый график обучения.
-- **Зона ответственности:** ML отвечает за модель и прод, аналитик — за вывод и бизнес-эффект.
-- **Когда ML не нужен:** если правило, сегмент или простое исследование решает задачу быстрее и дешевле.
+- **Task and metric:** the analyst helps determine what we are predicting and which action will change the metric.
+- **Data and features:** the analyst knows the domain and helps validate labeling and data leakage.
+- **Model metrics:** precision, recall, ROC-AUC, and calibration need to be translated into business language.
+- **Experiment:** A/B design, uplift, and control group matter more than a pretty training curve.
+- **Ownership:** ML owns the model and production; the analyst owns the conclusion and business impact.
+- **When ML is not needed:** when a rule, segment, or simple analysis solves the problem faster and more cheaply.
 
-### Стоит ли аналитику лезть в инженерию
+### Should Analysts Get into Engineering?
 
-**Короткий ответ:** базовую инженерию — да, глубокую — только осознанно.
+**Short answer:** basic engineering—yes; deep engineering—only deliberately.
 
-- **SQL:** агрегации, оконки, CTE, план запроса, понимание того, как устроено хранилище.
-- **Модель данных:** зерно, нормализация, звезда, витрины, ключи и связи.
-- **Python и автоматизация:** pandas, скрипты, регулярки, API и JSON.
-- **Инструменты:** git, командная строка, ETL/ELT, оркестрация, базовая работа с облачным DWH.
-- **Качество:** тесты данных, сверки, контроль дублей, пропусков и свежести.
-- **Что не обязательно:** Spark, Kafka, Kubernetes и MLOps — это уже отдельные профессии.
+- **SQL:** aggregations, window functions, CTEs, query plans, and an understanding of how the warehouse works.
+- **Data model:** grain, normalization, star schema, data marts, keys, and relationships.
+- **Python and automation:** pandas, scripts, regex, APIs, and JSON.
+- **Tools:** git, command line, ETL/ELT, orchestration, and basic cloud DWH work.
+- **Quality:** data tests, reconciliations, checks for duplicates, missing values, and freshness.
+- **Optional:** Spark, Kafka, Kubernetes, and MLOps—these are separate professions.
 
-> Инженерная грамотность нужна, чтобы понимать происхождение данных и говорить с DE на одном языке.
+> Engineering literacy is needed to understand data provenance and speak the same language as DE.
 
-### Куда развиваться аналитику
+### Career Paths for Analysts
 
-- **DA/PA → Analytics Engineer:** SQL, dbt, моделирование и тесты — самый близкий инженерный переход.
-- **DA/PA → Data Engineer:** пайплайны, оркестрация, облако и software engineering.
-- **DA/PA → DS/ML:** статистика, ML, эксперименты и MLOps.
-- **Оставаться аналитиком:** углублять продукт, причинность, статистику и коммуникацию — это тоже карьерный рост.
+- **DA/PA → Analytics Engineer:** SQL, dbt, modeling, and tests—the closest engineering transition.
+- **DA/PA → Data Engineer:** pipelines, orchestration, cloud, and software engineering.
+- **DA/PA → DS/ML:** statistics, ML, experiments, and MLOps.
+- **Stay an analyst:** deepen product, causality, statistics, and communication—this is also career growth.
 
-**Главное:** сильный аналитик — ***T-shaped специалист***: глубокая экспертиза в предметной области и метриках, но широкие базовые знания в инженерии и инструментах.
+**Key takeaway:** a strong analyst is a ***T-shaped specialist***: deep expertise in the domain and metrics, but broad foundational knowledge of engineering and tools.
 
-*Не гонитесь за стеком в ущерб умению задавать правильные вопросы.*
+*Do not chase the tech stack at the expense of your ability to ask the right questions.*
 
-> Роль важнее должности: аналитик — тот, кто превращает данные в решение, а не тот, кто громче всех перечисляет инструменты.
+> Role matters more than title: an analyst is someone who turns data into a decision, not the person who lists the most tools.
