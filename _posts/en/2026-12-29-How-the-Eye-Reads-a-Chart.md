@@ -68,8 +68,4 @@ The correct approach: make area proportional to the value — that is, radius pr
 - Is color used to convey quantities (it works better for categories)?
 - Is the scale meaning clear without referring to a legend?
 
-> The more precisely the visual channel (length, area, color, etc.) is chosen, the fewer labels are needed — and the harder it is to accidentally distort the data.
-
-> Choosing the right visualization channel makes a chart clearer: fewer labels are needed, and the risk of misreading decreases.
-
-> When the visual channel matches the data type precisely, the chart becomes self-explanatory: no redundant labels are needed, and it is harder to misinterpret.
+#### The more precisely the visual channel (length, area, color, etc.) is chosen, the fewer labels are needed — and the harder it is to accidentally distort the data.
