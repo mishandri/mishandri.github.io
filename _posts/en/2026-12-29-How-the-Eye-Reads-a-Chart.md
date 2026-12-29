@@ -52,6 +52,7 @@ The correct approach: make area proportional to the value — that is, radius pr
 - Sometimes a weak visual encoding is used deliberately — to emphasize the overall shape, while exact numbers are given in a table.
 
 ### What to Choose for a Task
+
 | Task | Channel | Form |
 |---|---|---|
 | Compare values | position, length | bar, dot |
