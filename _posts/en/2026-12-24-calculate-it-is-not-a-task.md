@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '"Calculate It" Is Not a Task'
-categories: [Product analytics]
+categories: [Data analytics]
 tags: [ProductAnalytics, DataAnalytics, Career, Analytics]
 ---
 ### Why "calculate it" is dangerous
