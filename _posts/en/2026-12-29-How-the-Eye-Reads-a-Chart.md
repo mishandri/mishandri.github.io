@@ -1,5 +1,5 @@
 ---
-layout: post_ru
+layout: post
 title: "How the Eye Reads a Chart"
 categories: [BI analytics]
 tags: [BI, DataAnalytics, Career, Analytics, Dashboards, Perception]
